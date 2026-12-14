@@ -1,3 +1,6 @@
+// JavaScript Objects — 25 Practice Questions
+// Each numbered example is wrapped in its own block so it can run in this file.
+
 // 1. Student object and all information
 {
   const student = { name: "Ali", age: 20, major: "Computer Science", grade: "B" };
@@ -183,4 +186,7 @@
   const updatedJSON = JSON.stringify(student);
   console.log("Updated JSON:", updatedJSON);
 }
+
+
+
 
